@@ -1,0 +1,35 @@
+#download {
+    & .card { 
+        position: relative;
+        padding-bottom: 15rem;
+        & > div {
+            max-width: 40rem;
+        } 
+
+        & div + img {
+            width: 14.875rem;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+        
+    }
+
+    & .socials {
+        margin-top: 2.5rem;
+        display: block;
+        margin-left: auto;
+    }
+
+    @media (width >= 80em) {
+        & .card {
+            padding: 8.75rem 5rem;
+
+            & div + img {
+                width: 29.125rem;
+            }
+        }
+
+        
+    }
+}
