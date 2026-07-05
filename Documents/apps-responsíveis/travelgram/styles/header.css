@@ -1,0 +1,70 @@
+header {
+    padding-block: 32px;
+}
+
+header .container, 
+#profile {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#profile {
+    gap: 1rem;
+}
+
+#profile > img {
+    width: 7.5rem;
+    height: 7.5rem;
+    object-fit: cover;
+}
+
+#profile div {
+    max-width: 384px;
+}
+
+#profile div h2{
+    color: var(--text-color-primary);
+    font: var(--text-lg);
+    margin-bottom: 8px;
+}
+
+#profile div p{
+    color: var(--text-color-secondary);
+    font: var(--text-md);
+}
+
+#info {
+  width: 280px;
+}
+
+#info ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font: var(--text-md);
+    color: var(--text-color-secondary);
+}
+
+#info ul li + li {
+    margin-top: 16px;
+}
+
+@media(width >= 80em) {
+    header .container,
+    #profile {
+        flex-direction: initial;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #profile {
+        gap: 2rem;
+    }
+
+    #profile > img {
+        width: 11rem;
+        height: 11rem;
+    }
+}
